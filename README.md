@@ -62,6 +62,14 @@ Subscribe the YouTube playlist to get updates on new lectures: https://www.youtu
 * [Slides as PDF](/lectures/lecture06/pdf/nlpwdl2026-lecture06-handout.pdf)
 * [YouTube recording](https://www.youtube.com/watch?v=NWiJ7PZvLk8)
 
+### Lecture 07: BERT as encoder-transformer
+
+2026-11-30
+
+* [Slides as PDF](/lectures/lecture07/pdf/nlpwdl2026-lecture07-handout.pdf)
+* [YouTube recording](TBD)
+
+
 
 ## FAQ
 
